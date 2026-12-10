@@ -53,7 +53,7 @@ public class ShulkerPickBlockClient implements ClientModInitializer {
         HudElementRegistry.attachElementBefore(
                 VanillaHudElements.HELD_ITEM_TOOLTIP,
                 Identifier.fromNamespaceAndPath(ShulkerPickBlock.MOD_ID, "picked_item"),
-                (context, tickCounter) -> PickBlockHud.render(context));
+                context -> PickBlockHud.render(context));
 
         LitematicaCompat.init();
 
