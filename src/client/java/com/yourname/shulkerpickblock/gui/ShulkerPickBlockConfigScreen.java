@@ -176,7 +176,7 @@ public class ShulkerPickBlockConfigScreen extends Screen {
 
     private static double toSliderValue(int ticks) {
         int span = ModConfig.HUD_DURATION_MAX_TICKS - ModConfig.HUD_DURATION_MIN_TICKS;
-        return Mth.clamp((double) (ticks - ModConfig.HUD_DURATION_MIN_TICKS) / span, 0.0D, 1.0D);
+        return Math.clamp((double) (ticks - ModConfig.HUD_DURATION_MIN_TICKS) / span, 0.0D, 1.0D);
     }
 
     // ---- Translation-key helpers ----
